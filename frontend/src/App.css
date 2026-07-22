@@ -1,0 +1,206 @@
+body{
+    margin:0;
+    background:#eef2f7;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.dashboard{
+    min-height:100vh;
+}
+
+.navbar{
+    background:#0f172a;
+    color:white;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:18px 40px;
+}
+
+.logo h2{
+    margin:0;
+}
+
+.nav-right{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.status{
+    width:12px;
+    height:12px;
+
+    background:limegreen;
+    border-radius:50%;
+}
+
+.container{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:30px;
+
+    padding:40px;
+}
+
+.card{
+
+    background:white;
+
+    border-radius:12px;
+
+    padding:25px;
+
+    box-shadow:0px 5px 15px rgba(0,0,0,.08);
+
+    min-height:350px;
+}
+
+.btn{
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 25px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    margin-top:20px;
+
+    font-size:16px;
+}
+
+.btn:hover{
+
+    background:#1d4ed8;
+}
+
+.preview-image{
+    width:100%;
+    height:320px;
+    object-fit:contain;
+    border-radius:10px;
+    margin-top:20px;
+}
+
+.preview-placeholder{
+    height:320px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    color:#888;
+
+    border:2px dashed #bbb;
+
+    margin-top:20px;
+
+    border-radius:10px;
+}
+
+.result-item{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin:25px 0;
+
+    padding-bottom:10px;
+
+    border-bottom:1px solid #eee;
+
+}
+
+.status-badge{
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    color:white;
+
+    font-weight:bold;
+
+}
+
+.pass{
+
+    background:#16a34a;
+
+}
+
+.fail{
+
+    background:#dc2626;
+
+}
+
+.form-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+    margin-bottom:18px;
+
+}
+
+.form-group label{
+
+    margin-bottom:6px;
+
+    font-weight:600;
+
+}
+
+.form-group input{
+
+    padding:12px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+    font-size:15px;
+
+}
+
+.history-card {
+    width: 100%;
+}
+
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.history-table th {
+    background: #2563eb;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+.history-table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.history-table tr:hover {
+    background: #f5f5f5;
+}
